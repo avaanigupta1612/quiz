@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gk.html">General Knowledge</a>
+        <a href="math.html">Maths Quiz</a>
+        <a href="science.html">Science quiz</a>
+    </nav>
+    <h2 id="header">Hello <span id="name">Guest</span>, Welcome To The Quiz, Your Name Is Now Registered.</h2>
+    <div class="flexbox">
+        <div class="col">
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th?id=OIP.X4MhvgjiBMIrPim5S6iRXwHaD1&pid=Api&P=0&h=180">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore at, perspiciatis quasi quam, deleniti assumenda laudantium a blanditiis illum voluptates accusamus similique. Corporis officiis, id itaque sunt tempore reprehenderit dolore!</p>
+                <a href="gk.html"><button>Start the Quiz</button></a>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card"> <img src="https://tse1.mm.bing.net/th?id=OIP.4xtwavkYwSjvbyV6ERxl2AHaEK&pid=Api&P=0&h=180">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore at, perspiciatis quasi quam, deleniti assumenda laudantium a blanditiis illum voluptates accusamus similique. Corporis officiis, id itaque sunt tempore reprehenderit dolore!</p>
+                <a href="math.html"><button>Start the Quiz</button></a></div>
+        </div>
+        <div class="col">
+            <div class="card"> <img src="https://www.quizony.com/science-quiz/imageForSharing.png">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore at, perspiciatis quasi quam, deleniti assumenda laudantium a blanditiis illum voluptates accusamus similique. Corporis officiis, id itaque sunt tempore reprehenderit dolore!</p>
+                <a href="science.html"><button>Start the Quiz</button></a></div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        let namebox = document.getElementById("name")
+        let name = prompt("Please write your name to continue","Guest")
+        namebox.innerHTML = name
+    </script>
+</body>
+</html>
